@@ -1,0 +1,14 @@
+{
+    "total_records": 15,
+    "valid_records": 4,
+    "invalid_records": 3,
+    "duplicate_records": 8,
+    "rejection_rate_percent": 73.33,
+    "years_found": [
+        2019
+    ],
+    "distinct_year_count": 1,
+    "expected_year_count": 7,
+    "seven_year_coverage": false,
+    "rejected_record_count": 11
+}

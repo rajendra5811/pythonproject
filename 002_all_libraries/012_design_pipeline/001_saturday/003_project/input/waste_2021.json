@@ -1,0 +1,57 @@
+[
+    {
+        "record_id": "WM0001",
+        "collection_date": "2021-01-15",
+        "municipality": " Hyderabad ",
+        "ward": "WARD-01",
+        "waste_type": "Plastic",
+        "collected_tonnes": 100,
+        "recycled_tonnes": 40,
+        "composted_tonnes": 0,
+        "landfilled_tonnes": 50
+    },
+    {
+        "record_id": "WM0002",
+        "collection_date": "2021-02-15",
+        "municipality": "Hyderabad",
+        "ward": "WARD-02",
+        "waste_type": "Organic",
+        "collected_tonnes": 200,
+        "recycled_tonnes": 10,
+        "composted_tonnes": 150,
+        "landfilled_tonnes": 30
+    },
+    {
+        "record_id": "WM0003",
+        "collection_date": "2021-03-15",
+        "municipality": "Warangal",
+        "ward": "WARD-03",
+        "waste_type": "Plastic",
+        "collected_tonnes": 80,
+        "recycled_tonnes": 30,
+        "composted_tonnes": 0,
+        "landfilled_tonnes": 50
+    },
+    {
+        "record_id": "WM0004",
+        "collection_date": "2021-04-15",
+        "municipality": "Hyderabad",
+        "ward": "WARD-01",
+        "waste_type": "Plastic",
+        "collected_tonnes": 100,
+        "recycled_tonnes": 40,
+        "composted_tonnes": 0,
+        "landfilled_tonnes": 50
+    },
+    {
+        "record_id": "WM0005",
+        "collection_date": "2021-05-15",
+        "municipality": "Warangal",
+        "ward": "WARD-04",
+        "waste_type": "Organic",
+        "collected_tonnes": -20,
+        "recycled_tonnes": 10,
+        "composted_tonnes": 0,
+        "landfilled_tonnes": 10
+    }
+]

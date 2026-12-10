@@ -1,0 +1,171 @@
+{
+    "annual": [
+        {
+            "year": 2019,
+            "collected_tonnes": 480,
+            "recycled_tonnes": 120,
+            "composted_tonnes": 150,
+            "landfilled_tonnes": 180,
+            "unaccounted_tonnes": 30,
+            "diversion_rate": 56.25,
+            "landfill_rate": 37.5,
+            "record_count": 4
+        }
+    ],
+    "monthly": [
+        {
+            "year": 2019,
+            "month": 1,
+            "collected_tonnes": 100,
+            "recycled_tonnes": 40,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 40.0,
+            "landfill_rate": 50.0,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 2,
+            "collected_tonnes": 200,
+            "recycled_tonnes": 10,
+            "composted_tonnes": 150,
+            "landfilled_tonnes": 30,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 80.0,
+            "landfill_rate": 15.0,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 3,
+            "collected_tonnes": 80,
+            "recycled_tonnes": 30,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 0,
+            "diversion_rate": 37.5,
+            "landfill_rate": 62.5,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 4,
+            "collected_tonnes": 100,
+            "recycled_tonnes": 40,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 40.0,
+            "landfill_rate": 50.0,
+            "record_count": 1
+        }
+    ],
+    "municipality": [
+        {
+            "municipality": "HYDERABAD",
+            "collected_tonnes": 400,
+            "recycled_tonnes": 90,
+            "composted_tonnes": 150,
+            "landfilled_tonnes": 130,
+            "unaccounted_tonnes": 30,
+            "diversion_rate": 60.0,
+            "landfill_rate": 32.5,
+            "record_count": 3
+        },
+        {
+            "municipality": "WARANGAL",
+            "collected_tonnes": 80,
+            "recycled_tonnes": 30,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 0,
+            "diversion_rate": 37.5,
+            "landfill_rate": 62.5,
+            "record_count": 1
+        }
+    ],
+    "waste_type": [
+        {
+            "waste_type": "Organic",
+            "collected_tonnes": 200,
+            "recycled_tonnes": 10,
+            "composted_tonnes": 150,
+            "landfilled_tonnes": 30,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 80.0,
+            "landfill_rate": 15.0,
+            "record_count": 1
+        },
+        {
+            "waste_type": "Plastic",
+            "collected_tonnes": 280,
+            "recycled_tonnes": 110,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 150,
+            "unaccounted_tonnes": 20,
+            "diversion_rate": 39.29,
+            "landfill_rate": 53.57,
+            "record_count": 3
+        }
+    ],
+    "monthly_municipality_type": [
+        {
+            "year": 2019,
+            "month": 1,
+            "municipality": "HYDERABAD",
+            "waste_type": "Plastic",
+            "collected_tonnes": 100,
+            "recycled_tonnes": 40,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 40.0,
+            "landfill_rate": 50.0,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 2,
+            "municipality": "HYDERABAD",
+            "waste_type": "Organic",
+            "collected_tonnes": 200,
+            "recycled_tonnes": 10,
+            "composted_tonnes": 150,
+            "landfilled_tonnes": 30,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 80.0,
+            "landfill_rate": 15.0,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 3,
+            "municipality": "WARANGAL",
+            "waste_type": "Plastic",
+            "collected_tonnes": 80,
+            "recycled_tonnes": 30,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 0,
+            "diversion_rate": 37.5,
+            "landfill_rate": 62.5,
+            "record_count": 1
+        },
+        {
+            "year": 2019,
+            "month": 4,
+            "municipality": "HYDERABAD",
+            "waste_type": "Plastic",
+            "collected_tonnes": 100,
+            "recycled_tonnes": 40,
+            "composted_tonnes": 0,
+            "landfilled_tonnes": 50,
+            "unaccounted_tonnes": 10,
+            "diversion_rate": 40.0,
+            "landfill_rate": 50.0,
+            "record_count": 1
+        }
+    ]
+}
