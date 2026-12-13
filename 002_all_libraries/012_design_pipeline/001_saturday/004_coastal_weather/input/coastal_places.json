@@ -1,0 +1,38 @@
+[
+    {
+      "current_id": "CUR001",
+      "current_name": "Gulf Stream",
+      "current_type": "warm",
+      "coastal_place": "Miami",
+      "country": "USA",
+      "coastal_air_temp_c": 26.0,
+      "baseline_air_temp_c": 24.0
+    },
+    {
+      "current_id": "CUR002",
+      "current_name": "California Current",
+      "current_type": "cold",
+      "coastal_place": "San Francisco",
+      "country": "USA",
+      "coastal_air_temp_c": 14.0,
+      "baseline_air_temp_c": 17.0
+    },
+    {
+      "current_id": "CUR003",
+      "current_name": "Canary Current",
+      "current_type": "cold",
+      "coastal_place": "Lisbon",
+      "country": "Portugal",
+      "coastal_air_temp_c": 18.0,
+      "baseline_air_temp_c": 18.5
+    },
+    {
+      "current_id": "CUR004",
+      "current_name": "Peru Current",
+      "current_type": "cold",
+      "coastal_place": "Lima",
+      "country": "Peru",
+      "coastal_air_temp_c": 19.0,
+      "baseline_air_temp_c": 19.0
+    }
+  ]

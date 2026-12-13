@@ -1,0 +1,54 @@
+[
+    {
+        "record_id": "OC001",
+        "date": "2026-01-10",
+        "current": "Gulf Stream",
+        "current_type": "warm",
+        "coastal_place": "Miami",
+        "country": "USA",
+        "water_temp_c": 24.5,
+        "water_anomaly_c": 2.5,
+        "air_anomaly_c": 2.0,
+        "signal": "WARM",
+        "speed_mps": 0.8
+    },
+    {
+        "record_id": "OC002",
+        "date": "2026-01-10",
+        "current": "California Current",
+        "current_type": "cold",
+        "coastal_place": "San Francisco",
+        "country": "USA",
+        "water_temp_c": 16.0,
+        "water_anomaly_c": -3.0,
+        "air_anomaly_c": -3.0,
+        "signal": "COLD",
+        "speed_mps": 0.5
+    },
+    {
+        "record_id": "OC003",
+        "date": "2026-01-10",
+        "current": "Canary Current",
+        "current_type": "cold",
+        "coastal_place": "Lisbon",
+        "country": "Portugal",
+        "water_temp_c": 18.0,
+        "water_anomaly_c": -0.2,
+        "air_anomaly_c": -0.5,
+        "signal": "NEUTRAL",
+        "speed_mps": 0.6
+    },
+    {
+        "record_id": "OC004",
+        "date": "2026-01-10",
+        "current": "Peru Current",
+        "current_type": "cold",
+        "coastal_place": "Lima",
+        "country": "Peru",
+        "water_temp_c": -5.0,
+        "water_anomaly_c": -15.0,
+        "air_anomaly_c": 0.0,
+        "signal": "COLD",
+        "speed_mps": 0.4
+    }
+]

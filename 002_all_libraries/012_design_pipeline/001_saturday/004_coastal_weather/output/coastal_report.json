@@ -1,0 +1,38 @@
+{
+    "Miami": {
+        "country": "USA",
+        "observations": 1,
+        "average_water_anomaly_c": 2.5,
+        "average_air_anomaly_c": 2.0,
+        "signals": {
+            "WARM": 1
+        }
+    },
+    "San Francisco": {
+        "country": "USA",
+        "observations": 1,
+        "average_water_anomaly_c": -3.0,
+        "average_air_anomaly_c": -3.0,
+        "signals": {
+            "COLD": 1
+        }
+    },
+    "Lisbon": {
+        "country": "Portugal",
+        "observations": 1,
+        "average_water_anomaly_c": -0.2,
+        "average_air_anomaly_c": -0.5,
+        "signals": {
+            "NEUTRAL": 1
+        }
+    },
+    "Lima": {
+        "country": "Peru",
+        "observations": 1,
+        "average_water_anomaly_c": -15.0,
+        "average_air_anomaly_c": 0.0,
+        "signals": {
+            "COLD": 1
+        }
+    }
+}
