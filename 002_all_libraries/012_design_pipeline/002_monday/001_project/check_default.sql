@@ -24,9 +24,14 @@ use employee
  --1. create a table emp2 where age column should only contain greater than 18.
  --2. create a table emp3 where country value automatic take INDIA as default.
  create table emp4(
- Id INT,
+ Id INT PRIMARY KEY,
  AGE INT CHECK (AGE > 18),
  COUNTRY varchar(28) DEFAULT 'india'
  )
  INSERT INTO EMP4 VALUES(1, 19, 'india')
  select * from EMP4
+ INSERT INTO EMP4 (id, age) values(2, 20) 
+
+-- 11.UNIQUE CAN BE NULL and PRIMARY KEY  IS ALWAYS NOT NULL
+ INSERT INTO emp4 VALUES (NULL, 20, 'RUSSIA')
+ --AFTER CHANGING ID AS PRIMARY KEY(Cannot insert the value NULL into column 'Id', table 'employee.dbo.emp4'; column does not allow nulls. INSERT fails.)
