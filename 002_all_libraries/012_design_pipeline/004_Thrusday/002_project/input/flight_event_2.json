@@ -1,0 +1,28 @@
+[
+    {
+      "flight_id": "FL001",
+      "aircraft_id": "AIR001",
+      "timestamp": "2026-12-17T10:00:00",
+      "altitude_ft": 28000,
+      "airspeed_knots": 450,
+      "vertical_speed_fpm": 500,
+      "fuel_percent": 72,
+      "engine_temp_c": 650,
+      "latitude": 17.38,
+      "longitude": 78.48,
+      "flight_status": "cruise"
+    },
+    {
+      "flight_id": "FL001",
+      "aircraft_id": "AIR001",
+      "timestamp": "2026-12-17T10:05:00",
+      "altitude_ft": 30000,
+      "airspeed_knots": 460,
+      "vertical_speed_fpm": 400,
+      "fuel_percent": 68,
+      "engine_temp_c": 660,
+      "latitude": 17.80,
+      "longitude": 79.10,
+      "flight_status": "cruise"
+    }
+  ]

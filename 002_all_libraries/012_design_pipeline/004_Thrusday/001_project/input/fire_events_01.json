@@ -1,0 +1,22 @@
+[
+    {
+      "event_id": "FIRE001",
+      "zone_id": "ZONE01",
+      "timestamp": "2026-12-17T10:00:00",
+      "temperature_c": 85.5,
+      "smoke_level": 72,
+      "wind_speed": 18.5,
+      "humidity": 25,
+      "fire_status": "active"
+    },
+    {
+      "event_id": "FIRE002",
+      "zone_id": "ZONE02",
+      "timestamp": "2026-12-17T10:01:00",
+      "temperature_c": 28,
+      "smoke_level": 10,
+      "wind_speed": 5,
+      "humidity": 65,
+      "fire_status": "inactive"
+    }
+  ]
