@@ -1,0 +1,38 @@
+[
+    {
+      "order_id": "ORD003",
+      "customer_id": "CUS001",
+      "flight_id": "FL101",
+      "origin": "HYD",
+      "destination": "DEL",
+      "booking_date": "2026-12-22T11:00:00",
+      "ticket_price": 6500,
+      "payment_status": "pending",
+      "booking_status": "confirmed",
+      "passengers": 1
+    },
+    {
+      "order_id": "ORD004",
+      "customer_id": "CUS003",
+      "flight_id": "FL103",
+      "origin": "CHN",
+      "destination": "HYD",
+      "booking_date": "2026-12-22T11:30:00",
+      "ticket_price": -3000,
+      "payment_status": "paid",
+      "booking_status": "confirmed",
+      "passengers": 1
+    },
+    {
+      "order_id": "ORD005",
+      "customer_id": "CUS004",
+      "flight_id": "FL104",
+      "origin": "DEL",
+      "destination": "BLR",
+      "booking_date": "2026-12-22T12:00:00",
+      "ticket_price": 5500,
+      "payment_status": "refunded",
+      "booking_status": "cancelled",
+      "passengers": 1
+    }
+  ]

@@ -1,0 +1,11 @@
+{
+    "total_orders": 0,
+    "paid_orders": 0,
+    "pending_orders": 0,
+    "refunded_orders": 0,
+    "cancelled_orders": 0,
+    "confirmed_paid_revenue": 0,
+    "route_revenue": {},
+    "customer_revenue": {},
+    "flight_passengers": {}
+}
